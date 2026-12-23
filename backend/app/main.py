@@ -27,7 +27,6 @@ app.add_middleware(
 )
 
 # Register API routes
-app.include_router(home.router)
 app.include_router(health.router)
 app.include_router(suppliers.router)
 app.include_router(pricing.router)
@@ -44,3 +43,5 @@ if FRONTEND_DIST_DIR.is_dir():
         if full_path and candidate.is_file():
             return FileResponse(candidate)
         return FileResponse(FRONTEND_DIST_DIR / "index.html")
+else:
+    app.include_router(home.router)
