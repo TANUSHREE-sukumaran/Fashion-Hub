@@ -1,0 +1,20 @@
+# Environments & secrets
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Test & IDE caches
+.pytest_cache/
+.vscode/
+.idea/

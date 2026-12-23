@@ -1,0 +1,71 @@
+product_id,supplier_id,brand_id,product_name,category,sub_category,gender_segment,barcode,size,colour,mrp,purchase_cost,selling_price,source
+PRD-001,SUP-001,BRD-001,Levi's White Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401268881786,,White,2199,1209,1799,supplier_csv
+PRD-002,SUP-001,BRD-001,Levi's White Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401268881779,,White,2199,1209,1799,supplier_csv
+PRD-003,SUP-001,BRD-001,Levi's White Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401268881762,,White,2199,1209,1799,supplier_csv
+PRD-004,SUP-001,BRD-001,Levi's White Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401268881793,,White,2199,1209,1799,supplier_csv
+PRD-005,SUP-001,BRD-001,Levi's White Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401268881816,,White,2199,1209,1799,supplier_csv
+PRD-006,SUP-001,BRD-001,Levi's Black Solid Relaxed Fit Shirt,Shirts,Relaxed fit,Men,5401221249530,,Black,2199,1209,1799,supplier_csv
+PRD-007,SUP-001,BRD-001,Levi's Black Solid Relaxed Fit Shirt,Shirts,Relaxed fit,Men,5401221249516,,Black,2199,1209,1799,supplier_csv
+PRD-008,SUP-001,BRD-001,Levi's Black Solid Relaxed Fit Shirt,Shirts,Relaxed fit,Men,5401221249509,,Black,2199,1209,1799,supplier_csv
+PRD-009,SUP-001,BRD-001,Levi's Black Solid Relaxed Fit Shirt,Shirts,Relaxed fit,Men,5401221249493,,Black,2199,1209,1799,supplier_csv
+PRD-010,SUP-001,BRD-001,Levi's Black Solid Relaxed Fit Shirt,Shirts,Relaxed fit,Men,5401221249523,,Black,2199,1209,1799,supplier_csv
+PRD-011,SUP-001,BRD-001,Levi's Medium Blue Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401180853137,,Medium Blue,2199,1209,1799,supplier_csv
+PRD-012,SUP-001,BRD-001,Levi's Medium Blue Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401180853120,,Medium Blue,2199,1209,1799,supplier_csv
+PRD-013,SUP-001,BRD-001,Levi's Medium Blue Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401180480081,,Medium Blue,2199,1209,1799,supplier_csv
+PRD-014,SUP-001,BRD-001,Levi's Medium Blue Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401180853144,,Medium Blue,2199,1209,1799,supplier_csv
+PRD-015,SUP-001,BRD-001,Levi's Medium Blue Solid Slim Fit Shirt,Shirts,Slim fit,Men,5401180853151,,Medium Blue,2199,1209,1799,supplier_csv
+PRD-016,SUP-002,BRD-002,U.S. Polo Assn. White Solid Polo T-Shirt,Polo T-shirts,Regular fit,Men,8905706082034,,White,1699,900,1399,supplier_csv
+PRD-017,SUP-002,BRD-002,U.S. Polo Assn. White Solid Polo T-Shirt,Polo T-shirts,Regular fit,Men,8905706082027,,White,1699,900,1399,supplier_csv
+PRD-018,SUP-002,BRD-002,U.S. Polo Assn. White Solid Polo T-Shirt,Polo T-shirts,Regular fit,Men,8905706082010,,White,1699,900,1399,supplier_csv
+PRD-019,SUP-002,BRD-002,U.S. Polo Assn. White Solid Polo T-Shirt,Polo T-shirts,Regular fit,Men,8905706082041,,White,1699,900,1399,supplier_csv
+PRD-020,SUP-002,BRD-002,U.S. Polo Assn. White Solid Polo T-Shirt,Polo T-shirts,Regular fit,Men,8905706082058,,White,1699,900,1399,supplier_csv
+PRD-021,SUP-004,BRD-003,Allen Solly White Formal Top,Tops,Formal,Women,8909238221268,,White,1999,1059,1649,supplier_csv
+PRD-022,SUP-004,BRD-003,Allen Solly White Formal Top,Tops,Formal,Women,8909238221244,,White,1999,1059,1649,supplier_csv
+PRD-023,SUP-004,BRD-003,Allen Solly White Formal Top,Tops,Formal,Women,8909238221237,,White,1999,1059,1649,supplier_csv
+PRD-024,SUP-004,BRD-003,Allen Solly White Formal Top,Tops,Formal,Women,8909238221220,,White,1999,1059,1649,supplier_csv
+PRD-025,SUP-004,BRD-003,Allen Solly White Formal Top,Tops,Formal,Women,8909238221251,,White,1999,1059,1649,supplier_csv
+PRD-026,SUP-004,BRD-003,Allen Solly White Formal Top,Tops,Formal,Women,8909238221275,,White,1999,1059,1649,supplier_csv
+PRD-027,SUP-004,BRD-003,Allen Solly Light Blue Formal Top,Tops,Formal,Women,8909238726978,,Light Blue,1999,1059,1649,supplier_csv
+PRD-028,SUP-004,BRD-003,Allen Solly Light Blue Formal Top,Tops,Formal,Women,8909238726954,,Light Blue,1999,1059,1649,supplier_csv
+PRD-029,SUP-004,BRD-003,Allen Solly Light Blue Formal Top,Tops,Formal,Women,8909238726947,,Light Blue,1999,1059,1649,supplier_csv
+PRD-030,SUP-004,BRD-003,Allen Solly Light Blue Formal Top,Tops,Formal,Women,8909238726930,,Light Blue,1999,1059,1649,supplier_csv
+PRD-031,SUP-004,BRD-003,Allen Solly Light Blue Formal Top,Tops,Formal,Women,8909238726961,,Light Blue,1999,1059,1649,supplier_csv
+PRD-032,SUP-004,BRD-003,Allen Solly Light Blue Formal Top,Tops,Formal,Women,8909238726985,,Light Blue,1999,1059,1649,supplier_csv
+PRD-033,SUP-004,BRD-003,Allen Solly White Half-Sleeve Formal Top,Tops,Formal,Women,8909238680881,,White,1999,1059,1649,supplier_csv
+PRD-034,SUP-004,BRD-003,Allen Solly White Half-Sleeve Formal Top,Tops,Formal,Women,8909238680867,,White,1999,1059,1649,supplier_csv
+PRD-035,SUP-004,BRD-003,Allen Solly White Half-Sleeve Formal Top,Tops,Formal,Women,8909238680850,,White,1999,1059,1649,supplier_csv
+PRD-036,SUP-004,BRD-003,Allen Solly White Half-Sleeve Formal Top,Tops,Formal,Women,8909238680843,,White,1999,1059,1500,supplier_csv
+PRD-037,SUP-004,BRD-003,Allen Solly White Half-Sleeve Formal Top,Tops,Formal,Women,8909238680874,,White,1999,1059,1600,supplier_csv
+PRD-038,SUP-004,BRD-003,Allen Solly Brown Casual Top,Tops,Casual,Women,8909068138804,,Brown,1199,743,999,supplier_csv
+PRD-039,SUP-004,BRD-003,Allen Solly Brown Casual Top,Tops,Casual,Women,8909068138781,,Brown,1199,743,999,supplier_csv
+PRD-040,SUP-004,BRD-003,Allen Solly Brown Casual Top,Tops,Casual,Women,8909068138774,,Brown,1199,743,999,supplier_csv
+PRD-041,SUP-005,BRD-010,Pantaloons Junior Boys Medium Blue Jeans,Jeans,Boys,Kids,8905685312689,,Medium Blue,999,599,849,supplier_csv
+PRD-042,SUP-005,BRD-010,Pantaloons Junior Boys Medium Blue Jeans,Jeans,Boys,Kids,8905685312696,,Medium Blue,999,599,849,supplier_csv
+PRD-043,SUP-005,BRD-010,Pantaloons Junior Boys Medium Blue Jeans,Jeans,Boys,Kids,8905685312702,,Medium Blue,999,599,849,supplier_csv
+PRD-044,SUP-005,BRD-010,Pantaloons Junior Boys Medium Blue Jeans,Jeans,Boys,Kids,8905685312719,,Medium Blue,999,599,849,supplier_csv
+PRD-045,SUP-005,BRD-010,Pantaloons Junior Girls Medium Blue Jeans,Jeans,Girls,Kids,8905500231201,,Medium Blue,999,599,849,supplier_csv
+PRD-046,SUP-005,BRD-010,Pantaloons Junior Girls Medium Blue Jeans,Jeans,Girls,Kids,8905500231218,,Medium Blue,999,599,849,supplier_csv
+PRD-047,SUP-005,BRD-010,Pantaloons Junior Girls Medium Blue Jeans,Jeans,Girls,Kids,8905500231195,,Medium Blue,999,599,849,supplier_csv
+PRD-048,SUP-005,BRD-010,Pantaloons Junior Girls Medium Blue Jeans,Jeans,Girls,Kids,8905500231232,,Medium Blue,999,599,849,supplier_csv
+PRD-049,SUP-005,BRD-010,Pantaloons Junior Girls Medium Blue Jeans,Jeans,Girls,Kids,8905500231249,,Medium Blue,999,599,849,supplier_csv
+PRD-050,SUP-005,BRD-010,Pantaloons Junior Girls Medium Blue Jeans,Jeans,Girls,Kids,8905500231225,,Medium Blue,999,599,849,supplier_csv
+PRD-051,SUP-012,BRD-011,Cream Solid Ankle-Length Casual Women Straight Fit Pants,Trousers,,Women,8905641021686,,Cream,1299,800,1000,supplier_csv
+PRD-052,SUP-012,BRD-011,Aqua Embroidered Casual Women Straight Fit Kurta,Kurtas,,Women,8905641800922,L,Aqua,3299,1200,2800,supplier_csv
+PRD-053,SUP-012,BRD-011,White Printed Ethnic V Neck Full Sleeves Thigh-Length Women Comfort Fit Kurta,Kurtas,,Women,8907319505399,"S,M,L",Off White,999,400,850,supplier_csv
+PRD-054,SUP-005,BRD-012,Black Print Casual Round Neck Short Sleeves Calf-Length Women Regular Fit Kurta,Kurtas,,Women,8907888154318,"M,L",Black,1199,500,1000,supplier_csv
+PRD-055,SUP-012,BRD-050,Women's Pink Casual Printed Regular Fit Kurta,Kurtas,,Women,8905641633391,,Pink,2299,500,1013.81,supplier_csv
+PRD-056,SUP-012,BRD-050,Black Solid Calf Length Casual Women Straight Fit Dress,Dresses,,Women,8905641263116,,Black,3599,1800,2468.62,supplier_csv
+PRD-057,SUP-012,BRD-232,Black Solid Calf Length Casual Women Straight Fit Dress,Dresses,,Women,8905641263161,M,Black,3599,600,2468.62,supplier_csv
+PRD-058,SUP-001,BRD-001,Men Blue Casual Shirt,Shirts,Casual,Men,8901234567890,M,Blue,1999.0,1000.0,,manual
+PRD-059,SUP-001,BRD-001,Men Black Casual Shirt,Shirts,Casual,Men,8901234567891,M,Black,2199.0,1100.0,,manual
+PRD-060,SUP-001,BRD-001,Men Grey Casual Shirt,Shirts,Casual,Men,8901234567892,L,Grey,2299.0,1150.0,,manual
+PRD-061,SUP-001,BRD-001,Levi's Indigo Denim Shirt,Shirts,,Men,7770001112223,L,Indigo,2499.0,1250.0,,manual
+PRD-062,SUP-002,BRD-002,US Cotton Polo Assn. Short Sleeve Relaxed Fit Cotton Polo (Men s) 1 Pack,Apparel & Accessories > Clothing > Shirts & Tops,,Men,786654572246,L,White,1200.0,800.0,,manual
+PRD-063,SUP-016,BRD-233,POLO RALPH LAUREN Classic Fit 3-Pack Tank Undershirts XL New in Box,Tshirt,,Men,196062731805,M,Gray,1300.0,700.0,,manual
+PRD-064,SUP-002,BRD-002,U.S. Polo Assn. Men's Short Sleeve V-Neck Tee,Shirts & Tops,,Men,786664457021,MD,Black,1800.0,800.0,,manual
+PRD-065,SUP-015,BRD-234,Green Print Casual V Neck 3/4th Sleeves Women Straight Fit Kurta,Kurtas,,Women,8907319982961,M,Green,2599.0,950.0,,manual
+PRD-066,SUP-014,BRD-235,Brown Printed Slim Fit Shirt,Shirts,,Men,8909504441673,L,Brown,1999.0,862.0,,manual
+PRD-067,SUP-012,BRD-236,White Printed Straight Fit Shirt,Shirts,,Women,8905641930964,S,White,1599.0,550.0,,manual
+PRD-068,SUP-012,BRD-237,Cream Solid Ankle-Length Casual Women Straight Fit Pants,Trousers,,Women,8905641021655,M,Cream,1299.0,340.0,,manual
+PRD-069,SUP-012,BRD-238,Blue Print Ethnic 3/4th Sleeves Calf-Length Women Comfort Fit Kurta,Kurtas,,Women,8907319503043,M,Blue,2999.0,1000.0,,manual
+PRD-070,SUP-012,BRD-241,Navy All - Over Printed Calf Length Regular Fit Dress,Dresses,,Women,- 8905641829169,,Navy,2999,1000,1469.02,manual
